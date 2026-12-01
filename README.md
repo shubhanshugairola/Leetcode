@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shubhanshugairola/Leetcode/tree/master/0002-add-two-numbers) |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
 | [2544-alternating-digit-sum](https://github.com/shubhanshugairola/Leetcode/tree/master/2544-alternating-digit-sum) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shubhanshugairola/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Greedy
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shubhanshugairola/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shubhanshugairola/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/shubhanshugairola/Leetcode/tree/master/2926-maximum-balanced-subsequence-sum) |
 ## Binary Indexed Tree
@@ -182,4 +184,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/shubhanshugairola/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shubhanshugairola/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
